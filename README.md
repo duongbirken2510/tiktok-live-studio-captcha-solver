@@ -60,13 +60,14 @@ You can customize runtime logging via environment variables:
 LOG_LEVEL=INFO LOG_IMAGES=true python -m tiktok_live_studio_captcha_solver
 ```
 
-## Credits
-
-Originally created by [gbiz123](https://github.com/gbiz123/tiktok-live-studio-captcha-solver).
-
 ## Donate & Support
 
-If you find this repository helpful and would like to support my work, you can buy me a coffee or donate via the links below. Every contribution is greatly appreciated!
+| 🇻🇳 Lời nhắn từ Tác giả | 🇬🇧 Note from the Author |
+| :--- | :--- |
+| **Chúc Tết & Đối Đáp Họ Hàng 3D Pro** được kiến trúc và phát triển bởi **Duong Birken** trong hệ sinh thái **TikApp Live**. Chúc kênh TikTok LIVE của bạn luôn đông vui, rộn ràng lộc Xuân và bùng nổ tương tác 24/7! | **Lunar Family Banter 3D PRO** is engineered by **Duong Birken** as part of the **TikApp Live** interactive broadcast suite. Wishing your TikTok LIVE streams nonstop engagement and Lunar New Year prosperity! |
 
-- **Buy Me a Coffee:** [https://www.buymeacoffee.com/duongbirken](https://www.buymeacoffee.com/duongbirken)
-- **GitHub Sponsors / PayPal:** *(Update with your preferred donation link)*
+- 🌐 **Hệ sinh thái Game Tương Tác TikTok LIVE:** [**https://www.tik.ap.vn**](https://www.tik.ap.vn)
+- 🌐 **Website Tác giả:** [**https://duongbirken.deta.vn**](https://duongbirken.deta.vn)
+- 📱 **Zalo Hỗ trợ Kỹ thuật 1:1:** [**0931.159.428**](https://zalo.me/0931159428)
+
+
