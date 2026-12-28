@@ -1,20 +1,17 @@
-name: Build and Release
+name: Build Windows Release
 
 on:
   push:
     tags:
       - "v*"
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
   build:
-    strategy:
-      matrix:
-        os: [windows-latest, macos-latest]
-    runs-on: ${{ matrix.os }}
-
+    runs-on: windows-latest
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -28,14 +25,15 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install pyinstaller
-          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-        shell: bash
+          if (Test-Path requirements.txt) { pip install -r requirements.txt }
+          if (Test-Path pyproject.toml) { pip install . }
 
-      - name: Build executable
+      - name: Build Windows executable
         run: |
-          pyinstaller --onefile --name my-app-${{ runner.os }} app.py
+          pyinstaller --onefile --name tiktok-captcha-solver --paths src --add-data "src/tiktok_live_studio_captcha_solver/resources;tiktok_live_studio_captcha_solver/resources" src/tiktok_live_studio_captcha_solver/__main__.py
 
-      - name: Upload Release Asset
+      - name: Upload to Release
+        if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
-          files: dist/*
+          files: dist/*.exe
