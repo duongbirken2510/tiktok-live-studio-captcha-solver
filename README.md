@@ -62,10 +62,6 @@ LOG_LEVEL=INFO LOG_IMAGES=true python -m tiktok_live_studio_captcha_solver
 
 ## Donate & Support
 
-| 🇻🇳 Lời nhắn từ Tác giả | 🇬🇧 Note from the Author |
-| :--- | :--- |
-| **Chúc Tết & Đối Đáp Họ Hàng 3D Pro** được kiến trúc và phát triển bởi **Duong Birken** trong hệ sinh thái **TikApp Live**. Chúc kênh TikTok LIVE của bạn luôn đông vui, rộn ràng lộc Xuân và bùng nổ tương tác 24/7! | **Lunar Family Banter 3D PRO** is engineered by **Duong Birken** as part of the **TikApp Live** interactive broadcast suite. Wishing your TikTok LIVE streams nonstop engagement and Lunar New Year prosperity! |
-
 - 🌐 **Hệ sinh thái Game Tương Tác TikTok LIVE:** [**https://www.tik.ap.vn**](https://www.tik.ap.vn)
 - 🌐 **Website Tác giả:** [**https://duongbirken.deta.vn**](https://duongbirken.deta.vn)
 - 📱 **Zalo Hỗ trợ Kỹ thuật 1:1:** [**0931.159.428**](https://zalo.me/0931159428)
